@@ -1,0 +1,32 @@
+{
+  "name": "homework-grader",
+  "productName": "智能作业批改助手",
+  "version": "1.0.0",
+  "description": "接入多模态 AI 的作业批改助手：图片/文档批改、原卷批改痕迹、批改标准记忆、批量批改、报告导出",
+  "main": "electron/main.js",
+  "author": "Teacher",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build:web": "vite build",
+    "dist": "vite build && electron-builder --win",
+    "dist:dir": "vite build && electron-builder --win --dir"
+  },
+  "dependencies": {
+    "docx": "^9.5.0",
+    "exceljs": "^4.4.0",
+    "iconv-lite": "^0.6.3",
+    "mammoth": "^1.9.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "electron": "^38.0.0",
+    "electron-builder": "^25.1.8",
+    "naive-ui": "^2.41.0",
+    "pdfjs-dist": "^4.10.38",
+    "vite": "^5.4.11",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  }
+}

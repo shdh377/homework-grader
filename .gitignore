@@ -1,0 +1,22 @@
+# 依赖与构建产物
+node_modules/
+dist/
+release/
+release-new/
+*.exe
+*.blockmap
+builder-debug.yml
+
+# 测试资源（可用 scripts/make-test-assets.mjs 重新生成）
+test-assets/
+
+# 运行日志
+*.log
+electron-log.txt
+
+# 编辑器 / 工具
+.zcode/
+.vscode/
+.idea/
+*.local
+.DS_Store
